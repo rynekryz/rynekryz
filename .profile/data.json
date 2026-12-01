@@ -1,6 +1,6 @@
 {
- "key": "c4f4289e",
- "stars": 15,
+ "key": "71c71dd2",
+ "stars": 16,
  "contributions": 426,
  "repos": 13,
  "followers": 32,
@@ -118,9 +118,13 @@
    {
     "c": 0,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -128,7 +132,7 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 0,
   "longest": 13
  },
  "pins": [
@@ -137,7 +141,7 @@
    "url": "https://github.com/rynekryz/sniffsniff",
    "text": "Network traffic monitor for Android. See what every app is doing, on your device only.",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -273,6 +277,26 @@
    ]
   },
   {
+   "name": "sniffsniff",
+   "url": "https://github.com/rynekryz/sniffsniff",
+   "text": "Network traffic monitor for Android. See what every app is doing, on your device only.",
+   "fork": false,
+   "stars": 2,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "android-app",
+    "cybersecurity",
+    "jetpack-compose",
+    "kotlin",
+    "material-you",
+    "material3-expressive",
+    "md3e",
+    "network-analyzer",
+    "network-diagnostics"
+   ]
+  },
+  {
    "name": "webgl-raytracing-test",
    "url": "https://github.com/rynekryz/webgl-raytracing-test",
    "text": "Some glsl stuff",
@@ -330,26 +354,6 @@
     "material-you",
     "matugen",
     "md3e"
-   ]
-  },
-  {
-   "name": "sniffsniff",
-   "url": "https://github.com/rynekryz/sniffsniff",
-   "text": "Network traffic monitor for Android. See what every app is doing, on your device only.",
-   "fork": false,
-   "stars": 1,
-   "language": "Kotlin",
-   "topics": [
-    "android",
-    "android-app",
-    "cybersecurity",
-    "jetpack-compose",
-    "kotlin",
-    "material-you",
-    "material3-expressive",
-    "md3e",
-    "network-analyzer",
-    "network-diagnostics"
    ]
   },
   {
