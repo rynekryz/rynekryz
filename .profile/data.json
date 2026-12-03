@@ -1,7 +1,7 @@
 {
- "key": "fa0a4bf0",
+ "key": "e549e410",
  "stars": 16,
- "contributions": 426,
+ "contributions": 428,
  "repos": 13,
  "followers": 31,
  "languages": [
@@ -11,7 +11,11 @@
   ],
   [
    "Rust",
-   152875
+   177866
+  ],
+  [
+   "Astro",
+   148442
   ],
   [
    "JavaScript",
@@ -19,19 +23,15 @@
   ],
   [
    "CSS",
-   135030
+   136009
   ],
   [
-   "Astro",
-   129175
+   "TypeScript",
+   80427
   ],
   [
    "HTML",
    71639
-  ],
-  [
-   "TypeScript",
-   63396
   ]
  ],
  "days": [
@@ -128,15 +128,19 @@
    {
     "c": 0,
     "day": 2,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 3,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 13
  },
  "pins": [
