@@ -1,6 +1,6 @@
 {
- "key": "6139a5e3",
- "stars": 21,
+ "key": "dd45c187",
+ "stars": 22,
  "contributions": 479,
  "repos": 16,
  "followers": 29,
@@ -118,9 +118,13 @@
    {
     "c": 30,
     "day": 28,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 29,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -216,7 +220,7 @@
    "url": "https://github.com/rynekryz/graphyte",
    "text": "Open-source maps app for Android, powered by OpenStreetMap. No API keys. No accounts. No tracking.",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -313,6 +317,26 @@
    ]
   },
   {
+   "name": "graphyte",
+   "url": "https://github.com/rynekryz/graphyte",
+   "text": "Open-source maps app for Android, powered by OpenStreetMap. No API keys. No accounts. No tracking.",
+   "fork": false,
+   "stars": 2,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "android-app",
+    "gps",
+    "kotlin",
+    "kotlin-android",
+    "maplibre",
+    "maps",
+    "material-design",
+    "material-design-3-expressive",
+    "md3e"
+   ]
+  },
+  {
    "name": "webgl-raytracing-test",
    "url": "https://github.com/rynekryz/webgl-raytracing-test",
    "text": "Some glsl stuff",
@@ -389,26 +413,6 @@
    "stars": 1,
    "language": "Astro",
    "topics": []
-  },
-  {
-   "name": "graphyte",
-   "url": "https://github.com/rynekryz/graphyte",
-   "text": "Open-source maps app for Android, powered by OpenStreetMap. No API keys. No accounts. No tracking.",
-   "fork": false,
-   "stars": 1,
-   "language": "Kotlin",
-   "topics": [
-    "android",
-    "android-app",
-    "gps",
-    "kotlin",
-    "kotlin-android",
-    "maplibre",
-    "maps",
-    "material-design",
-    "material-design-3-expressive",
-    "md3e"
-   ]
   },
   {
    "name": "rynekryz",
