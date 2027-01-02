@@ -1,6 +1,6 @@
 {
- "key": "e6b4ee51",
- "stars": 23,
+ "key": "b31b3809",
+ "stars": 24,
  "contributions": 479,
  "repos": 16,
  "followers": 29,
@@ -293,6 +293,15 @@
    ]
   },
   {
+   "name": "uprun",
+   "url": "https://github.com/rynekryz/uprun",
+   "text": "Tiny Windows uptime and battery widget in Material 3 Expressive",
+   "fork": false,
+   "stars": 2,
+   "language": "Rust",
+   "topics": []
+  },
+  {
    "name": "sniffsniff",
    "url": "https://github.com/rynekryz/sniffsniff",
    "text": "Network traffic monitor for Android. See what every app is doing, on your device only.",
@@ -371,15 +380,6 @@
     "raytracing",
     "realtime-rendering"
    ]
-  },
-  {
-   "name": "uprun",
-   "url": "https://github.com/rynekryz/uprun",
-   "text": "Tiny Windows uptime and battery widget in Material 3 Expressive",
-   "fork": false,
-   "stars": 1,
-   "language": "Rust",
-   "topics": []
   },
   {
    "name": "sonance",
